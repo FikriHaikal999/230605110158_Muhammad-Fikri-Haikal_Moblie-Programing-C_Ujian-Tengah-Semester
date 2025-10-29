@@ -1,0 +1,114 @@
+[
+  {
+    "id": "m1",
+    "title": "Inception",
+    "genre": "Sci-Fi, Thriller",
+    "year": "2010",
+    "poster": "https://upload.wikimedia.org/wikipedia/id/9/91/Inception_poster.jpg",
+    "description": "Inception adalah film fiksi ilmiah aksi thriller psikologis tahun 2010 yang disutradarai dan ditulis oleh Christopher Nolan. Film ini terkenal dengan konsepnya yang kompleks, visual yang memukau, dan alur cerita yang berlapis-lapis, berlatar di dunia di mana teknologi memungkinkan orang untuk memasuki alam bawah sadar orang lain melalui mimpi.",
+    "details": {
+      "director": "Christopher Nolan",
+      "duration": "2h 28m",
+      "rating": "8.8/10",
+      "studio": "Warner Bros."
+    }
+  },
+  {
+    "id": "m2",
+    "title": "Interstellar",
+    "genre": "Adventure, Drama, Sci-Fi",
+    "year": "2014",
+    "poster": "https://upload.wikimedia.org/wikipedia/id/b/bc/Interstellar_film_poster.jpg",
+    "description": "Ketika Bumi menjadi tidak dapat dihuni di masa depan, seorang petani dan mantan pilot NASA, Joseph Cooper, ditugaskan untuk mengemudikan pesawat ruang angkasa, bersama dengan tim peneliti, untuk menemukan planet baru bagi manusia.",
+    "details": {
+      "director": "Christopher Nolan",
+      "duration": "2h 49m",
+      "rating": "8.6/10",
+      "studio": "Paramount Pictures"
+    }
+  },
+  {
+    "id": "m3",
+    "title": "The Dark Knight",
+    "genre": "Action, Crime, Drama",
+    "year": "2008",
+    "poster": "https://upload.wikimedia.org/wikipedia/id/8/8a/Dark_Knight.jpg",
+    "description": "The Dark Knight adalah film pahlawan super tahun 2008 yang disutradarai oleh Christopher Nolan. Film ini merupakan sekuel dari Batman Begins dan menempatkan Batman alias Bruce Wayne (Christian Bale) menghadapi ancaman terbesarnya.",
+    "details": {
+      "director": "Christopher Nolan",
+      "duration": "2h 32m",
+      "rating": "9.0/10",
+      "studio": "Warner Bros."
+    }
+  },
+  {
+    "id": "m4",
+    "title": "Avatar: The Way of Water",
+    "genre": "Action, Adventure, Fantasy",
+    "year": "2022",
+    "poster": "https://upload.wikimedia.org/wikipedia/id/5/54/Avatar_The_Way_of_Water_poster.jpg",
+    "description": "Avatar: The Way of Water adalah sekuel dari film Avatar tahun 2009 yang disutradarai oleh James Cameron. Film ini melanjutkan kisah Jake Sully dan Neytiri di dunia Pandora, dengan fokus pada eksplorasi lautan dan kehidupan bawah airnya.",
+    "details": {
+      "director": "James Cameron",
+      "duration": "3h 12m",
+      "rating": "7.8/10",
+      "studio": "20th Century Studios"
+    }
+  },
+  {
+    "id": "m5",
+    "title": "Titanic",
+    "genre": "Drama, Romance",
+    "year": "1997",
+    "poster": "https://upload.wikimedia.org/wikipedia/id/1/19/Titanic_%28Official_Film_Poster%29.png",
+    "description": "Titanic adalah film drama romantis epik tahun 1997 yang disutradarai oleh James Cameron. Film ini mengisahkan kisah cinta fiktif antara Jack Dawson dan Rose DeWitt Bukater di atas kapal RMS Titanic yang naas.",
+    "details": {
+      "director": "James Cameron",
+      "duration": "3h 14m",
+      "rating": "7.8/10",
+      "studio": "20th Century Fox"
+    }
+  },
+  {
+    "id": "m6",
+    "title": "The Matrix",
+    "genre": "Action, Sci-Fi",
+    "year": "1999",
+    "poster": "https://upload.wikimedia.org/wikipedia/id/c/c1/The_Matrix_Poster.jpg",
+    "description": "The Matrix adalah film fiksi ilmiah aksi tahun 1999 yang disutradarai oleh The Wachowskis. Film ini mengikuti kisah Neo, seorang hacker komputer yang menemukan bahwa dunia yang dia kenal hanyalah simulasi yang dikendalikan oleh mesin-mesin cerdas.",
+    "details": {
+      "director": "The Wachowskis",
+      "duration": "2h 16m",
+      "rating": "8.7/10",
+      "studio": "Warner Bros."
+    }
+  },
+  {
+    "id": "m7",
+    "title": "Avatar",
+    "genre": "Action, Adventure, Fantasy",
+    "year": "2009",
+    "poster": "https://upload.wikimedia.org/wikipedia/id/b/b0/Avatar-Teaser-Poster.jpg",
+    "description": "Avatar adalah film fiksi ilmiah epik tahun 2009 yang disutradarai oleh James Cameron. Film ini berlatar di dunia Pandora, di mana manusia berusaha mengeksploitasi sumber daya alamnya, sementara penduduk asli Na'vi berjuang untuk melindungi tanah mereka.",
+    "details": {
+      "director": "James Cameron",
+      "duration": "2h 42m",
+      "rating": "7.8/10",
+      "studio": "20th Century Fox"
+    }
+  },
+  {
+    "id": "m8",
+    "title": "Avengers: Endgame",
+    "genre": "Action, Adventure, Drama",
+    "year": "2019",
+    "poster": "https://upload.wikimedia.org/wikipedia/id/0/0d/Avengers_Endgame_poster.jpg",
+    "description": "Avengers: Endgame adalah film pahlawan super tahun 2019 yang disutradarai oleh Anthony dan Joe Russo. Film ini merupakan kelanjutan dari Avengers: Infinity War dan menampilkan perjuangan para Avengers untuk mengalahkan Thanos dan mengembalikan keseimbangan di alam semesta.",
+    "details": {
+      "director": "Anthony and Joe Russo",
+      "duration": "3h 1m",
+      "rating": "8.4/10",
+      "studio": "Marvel Studios"
+    }
+  }
+]
